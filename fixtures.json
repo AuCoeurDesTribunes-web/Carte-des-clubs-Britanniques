@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T08:49:56.869Z",
+  "generated_at": "2026-12-11T23:04:31.241Z",
   "clubs": {
     "Ipswich Town FC": [
       {
@@ -1509,86 +1509,6 @@
         "opponent": "Fulham FC",
         "competition": "Premier League",
         "competitionSlug": "premier-league"
-      }
-    ],
-    "Bolton Wanderers FC": [
-      {
-        "date": "2026-12-11T20:00:00Z",
-        "opponent": "Wrexham FC",
-        "competition": "Championship",
-        "competitionSlug": "england-championship"
-      },
-      {
-        "date": "2026-12-26T12:30:00Z",
-        "opponent": "Burnley FC",
-        "competition": "Championship",
-        "competitionSlug": "england-championship"
-      },
-      {
-        "date": "2027-01-16T12:00:00Z",
-        "opponent": "Southampton FC",
-        "competition": "Championship",
-        "competitionSlug": "england-championship"
-      },
-      {
-        "date": "2027-01-26T12:00:00Z",
-        "opponent": "Charlton Athletic FC",
-        "competition": "Championship",
-        "competitionSlug": "england-championship"
-      },
-      {
-        "date": "2027-01-30T12:00:00Z",
-        "opponent": "Derby County FC",
-        "competition": "Championship",
-        "competitionSlug": "england-championship"
-      },
-      {
-        "date": "2027-02-17T12:00:00Z",
-        "opponent": "Wolverhampton Wanderers",
-        "competition": "Championship",
-        "competitionSlug": "england-championship"
-      },
-      {
-        "date": "2027-02-20T12:00:00Z",
-        "opponent": "Norwich City FC",
-        "competition": "Championship",
-        "competitionSlug": "england-championship"
-      },
-      {
-        "date": "2027-03-02T12:00:00Z",
-        "opponent": "Queens Park Rangers",
-        "competition": "Championship",
-        "competitionSlug": "england-championship"
-      },
-      {
-        "date": "2027-03-13T12:00:00Z",
-        "opponent": "Birmingham City FC",
-        "competition": "Championship",
-        "competitionSlug": "england-championship"
-      },
-      {
-        "date": "2027-04-03T12:00:00Z",
-        "opponent": "Watford FC",
-        "competition": "Championship",
-        "competitionSlug": "england-championship"
-      },
-      {
-        "date": "2027-04-10T12:00:00Z",
-        "opponent": "Millwall FC",
-        "competition": "Championship",
-        "competitionSlug": "england-championship"
-      },
-      {
-        "date": "2027-04-20T12:00:00Z",
-        "opponent": "Sheffield United FC",
-        "competition": "Championship",
-        "competitionSlug": "england-championship"
-      },
-      {
-        "date": "2027-04-24T12:00:00Z",
-        "opponent": "Swansea City AFC",
-        "competition": "Championship",
-        "competitionSlug": "england-championship"
       }
     ],
     "Preston North End FC": [
@@ -3431,78 +3351,78 @@
         "competitionSlug": "england-championship"
       }
     ],
-    "Hamburger SV": [
+    "Bolton Wanderers FC": [
       {
-        "date": "2026-12-11T19:30:00Z",
-        "opponent": "FC Schalke 04",
-        "competition": "Bundesliga",
-        "competitionSlug": "germany-bundesliga"
+        "date": "2026-12-26T12:30:00Z",
+        "opponent": "Burnley FC",
+        "competition": "Championship",
+        "competitionSlug": "england-championship"
       },
       {
-        "date": "2027-01-10T16:30:00Z",
-        "opponent": "Bayer Leverkusen",
-        "competition": "Bundesliga",
-        "competitionSlug": "germany-bundesliga"
+        "date": "2027-01-16T12:00:00Z",
+        "opponent": "Southampton FC",
+        "competition": "Championship",
+        "competitionSlug": "england-championship"
       },
       {
-        "date": "2027-01-16T14:30:00Z",
-        "opponent": "FC Augsburg",
-        "competition": "Bundesliga",
-        "competitionSlug": "germany-bundesliga"
+        "date": "2027-01-26T12:00:00Z",
+        "opponent": "Charlton Athletic FC",
+        "competition": "Championship",
+        "competitionSlug": "england-championship"
       },
       {
-        "date": "2027-01-23T17:30:00Z",
-        "opponent": "Borussia Dortmund",
-        "competition": "Bundesliga",
-        "competitionSlug": "germany-bundesliga"
+        "date": "2027-01-30T12:00:00Z",
+        "opponent": "Derby County FC",
+        "competition": "Championship",
+        "competitionSlug": "england-championship"
       },
       {
-        "date": "2027-02-06T00:00:00Z",
-        "opponent": "RB Leipzig",
-        "competition": "Bundesliga",
-        "competitionSlug": "germany-bundesliga"
+        "date": "2027-02-17T12:00:00Z",
+        "opponent": "Wolverhampton Wanderers",
+        "competition": "Championship",
+        "competitionSlug": "england-championship"
       },
       {
-        "date": "2027-02-20T00:00:00Z",
-        "opponent": "TSG Hoffenheim",
-        "competition": "Bundesliga",
-        "competitionSlug": "germany-bundesliga"
+        "date": "2027-02-20T12:00:00Z",
+        "opponent": "Norwich City FC",
+        "competition": "Championship",
+        "competitionSlug": "england-championship"
       },
       {
-        "date": "2027-03-03T00:00:00Z",
-        "opponent": "SC Paderborn 07",
-        "competition": "Bundesliga",
-        "competitionSlug": "germany-bundesliga"
+        "date": "2027-03-02T12:00:00Z",
+        "opponent": "Queens Park Rangers",
+        "competition": "Championship",
+        "competitionSlug": "england-championship"
       },
       {
-        "date": "2027-03-06T00:00:00Z",
-        "opponent": "Eintracht Frankfurt",
-        "competition": "Bundesliga",
-        "competitionSlug": "germany-bundesliga"
+        "date": "2027-03-13T12:00:00Z",
+        "opponent": "Birmingham City FC",
+        "competition": "Championship",
+        "competitionSlug": "england-championship"
       },
       {
-        "date": "2027-03-20T00:00:00Z",
-        "opponent": "Werder Bremen",
-        "competition": "Bundesliga",
-        "competitionSlug": "germany-bundesliga"
+        "date": "2027-04-03T12:00:00Z",
+        "opponent": "Watford FC",
+        "competition": "Championship",
+        "competitionSlug": "england-championship"
       },
       {
-        "date": "2027-04-10T00:00:00Z",
-        "opponent": "Union Berlin",
-        "competition": "Bundesliga",
-        "competitionSlug": "germany-bundesliga"
+        "date": "2027-04-10T12:00:00Z",
+        "opponent": "Millwall FC",
+        "competition": "Championship",
+        "competitionSlug": "england-championship"
       },
       {
-        "date": "2027-04-24T00:00:00Z",
-        "opponent": "SV Elversberg",
-        "competition": "Bundesliga",
-        "competitionSlug": "germany-bundesliga"
+        "date": "2027-04-20T12:00:00Z",
+        "opponent": "Sheffield United FC",
+        "competition": "Championship",
+        "competitionSlug": "england-championship"
       },
       {
-        "date": "2027-05-15T00:00:00Z",
-        "opponent": "SC Freiburg",
-        "competition": "Bundesliga",
-        "competitionSlug": "germany-bundesliga"
+        "date": "2027-04-24T12:00:00Z",
+        "opponent": "Swansea City AFC",
+        "competition": "Championship",
+        "competitionSlug": "england-championship"
       }
     ],
     "SC Paderborn 07": [
@@ -4679,78 +4599,72 @@
         "competitionSlug": "germany-bundesliga"
       }
     ],
-    "Udinese Calcio": [
+    "Hamburger SV": [
       {
-        "date": "2026-12-11T19:45:00Z",
-        "opponent": "Frosinone Calcio",
-        "competition": "Serie A",
-        "competitionSlug": "italy-serie-a"
+        "date": "2027-01-10T16:30:00Z",
+        "opponent": "Bayer Leverkusen",
+        "competition": "Bundesliga",
+        "competitionSlug": "germany-bundesliga"
       },
       {
-        "date": "2027-01-03T14:00:00Z",
-        "opponent": "Atalanta BC",
-        "competition": "Serie A",
-        "competitionSlug": "italy-serie-a"
+        "date": "2027-01-16T14:30:00Z",
+        "opponent": "FC Augsburg",
+        "competition": "Bundesliga",
+        "competitionSlug": "germany-bundesliga"
       },
       {
-        "date": "2027-01-11T19:45:00Z",
-        "opponent": "SSC Napoli",
-        "competition": "Serie A",
-        "competitionSlug": "italy-serie-a"
+        "date": "2027-01-23T17:30:00Z",
+        "opponent": "Borussia Dortmund",
+        "competition": "Bundesliga",
+        "competitionSlug": "germany-bundesliga"
       },
       {
-        "date": "2027-01-31T00:00:00Z",
-        "opponent": "Bologna FC",
-        "competition": "Serie A",
-        "competitionSlug": "italy-serie-a"
+        "date": "2027-02-06T00:00:00Z",
+        "opponent": "RB Leipzig",
+        "competition": "Bundesliga",
+        "competitionSlug": "germany-bundesliga"
       },
       {
-        "date": "2027-02-14T00:00:00Z",
-        "opponent": "Venezia FC",
-        "competition": "Serie A",
-        "competitionSlug": "italy-serie-a"
+        "date": "2027-02-20T00:00:00Z",
+        "opponent": "TSG Hoffenheim",
+        "competition": "Bundesliga",
+        "competitionSlug": "germany-bundesliga"
       },
       {
-        "date": "2027-02-21T00:00:00Z",
-        "opponent": "Parma Calcio",
-        "competition": "Serie A",
-        "competitionSlug": "italy-serie-a"
+        "date": "2027-03-03T00:00:00Z",
+        "opponent": "SC Paderborn 07",
+        "competition": "Bundesliga",
+        "competitionSlug": "germany-bundesliga"
       },
       {
-        "date": "2027-03-07T00:00:00Z",
-        "opponent": "Inter Milan",
-        "competition": "Serie A",
-        "competitionSlug": "italy-serie-a"
+        "date": "2027-03-06T00:00:00Z",
+        "opponent": "Eintracht Frankfurt",
+        "competition": "Bundesliga",
+        "competitionSlug": "germany-bundesliga"
       },
       {
-        "date": "2027-03-21T00:00:00Z",
-        "opponent": "Torino FC",
-        "competition": "Serie A",
-        "competitionSlug": "italy-serie-a"
+        "date": "2027-03-20T00:00:00Z",
+        "opponent": "Werder Bremen",
+        "competition": "Bundesliga",
+        "competitionSlug": "germany-bundesliga"
       },
       {
-        "date": "2027-04-11T00:00:00Z",
-        "opponent": "AC Monza",
-        "competition": "Serie A",
-        "competitionSlug": "italy-serie-a"
+        "date": "2027-04-10T00:00:00Z",
+        "opponent": "Union Berlin",
+        "competition": "Bundesliga",
+        "competitionSlug": "germany-bundesliga"
       },
       {
-        "date": "2027-05-02T00:00:00Z",
-        "opponent": "Genoa",
-        "competition": "Serie A",
-        "competitionSlug": "italy-serie-a"
+        "date": "2027-04-24T00:00:00Z",
+        "opponent": "SV Elversberg",
+        "competition": "Bundesliga",
+        "competitionSlug": "germany-bundesliga"
       },
       {
-        "date": "2027-05-09T00:00:00Z",
-        "opponent": "Juventus",
-        "competition": "Serie A",
-        "competitionSlug": "italy-serie-a"
-      },
-      {
-        "date": "2027-05-23T00:00:00Z",
-        "opponent": "US Sassuolo",
-        "competition": "Serie A",
-        "competitionSlug": "italy-serie-a"
+        "date": "2027-05-15T00:00:00Z",
+        "opponent": "SC Freiburg",
+        "competition": "Bundesliga",
+        "competitionSlug": "germany-bundesliga"
       }
     ],
     "Cagliari Calcio": [
@@ -6105,6 +6019,74 @@
       {
         "date": "2027-05-30T00:00:00Z",
         "opponent": "Torino FC",
+        "competition": "Serie A",
+        "competitionSlug": "italy-serie-a"
+      }
+    ],
+    "Udinese Calcio": [
+      {
+        "date": "2027-01-03T14:00:00Z",
+        "opponent": "Atalanta BC",
+        "competition": "Serie A",
+        "competitionSlug": "italy-serie-a"
+      },
+      {
+        "date": "2027-01-11T19:45:00Z",
+        "opponent": "SSC Napoli",
+        "competition": "Serie A",
+        "competitionSlug": "italy-serie-a"
+      },
+      {
+        "date": "2027-01-31T00:00:00Z",
+        "opponent": "Bologna FC",
+        "competition": "Serie A",
+        "competitionSlug": "italy-serie-a"
+      },
+      {
+        "date": "2027-02-14T00:00:00Z",
+        "opponent": "Venezia FC",
+        "competition": "Serie A",
+        "competitionSlug": "italy-serie-a"
+      },
+      {
+        "date": "2027-02-21T00:00:00Z",
+        "opponent": "Parma Calcio",
+        "competition": "Serie A",
+        "competitionSlug": "italy-serie-a"
+      },
+      {
+        "date": "2027-03-07T00:00:00Z",
+        "opponent": "Inter Milan",
+        "competition": "Serie A",
+        "competitionSlug": "italy-serie-a"
+      },
+      {
+        "date": "2027-03-21T00:00:00Z",
+        "opponent": "Torino FC",
+        "competition": "Serie A",
+        "competitionSlug": "italy-serie-a"
+      },
+      {
+        "date": "2027-04-11T00:00:00Z",
+        "opponent": "AC Monza",
+        "competition": "Serie A",
+        "competitionSlug": "italy-serie-a"
+      },
+      {
+        "date": "2027-05-02T00:00:00Z",
+        "opponent": "Genoa",
+        "competition": "Serie A",
+        "competitionSlug": "italy-serie-a"
+      },
+      {
+        "date": "2027-05-09T00:00:00Z",
+        "opponent": "Juventus",
+        "competition": "Serie A",
+        "competitionSlug": "italy-serie-a"
+      },
+      {
+        "date": "2027-05-23T00:00:00Z",
+        "opponent": "US Sassuolo",
         "competition": "Serie A",
         "competitionSlug": "italy-serie-a"
       }
