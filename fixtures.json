@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T08:20:10.231Z",
+  "generated_at": "2026-12-16T16:54:08.336Z",
   "clubs": {
     "Brentford FC": [
       {
@@ -4507,7 +4507,7 @@
         "competitionSlug": "italy-serie-a"
       },
       {
-        "date": "2027-01-24T00:00:00Z",
+        "date": "2027-01-24T17:00:00Z",
         "opponent": "AC Milan",
         "competition": "Serie A",
         "competitionSlug": "italy-serie-a"
@@ -4575,13 +4575,13 @@
         "competitionSlug": "italy-serie-a"
       },
       {
-        "date": "2027-01-17T00:00:00Z",
+        "date": "2027-01-17T11:30:00Z",
         "opponent": "Udinese Calcio",
         "competition": "Serie A",
         "competitionSlug": "italy-serie-a"
       },
       {
-        "date": "2027-01-24T00:00:00Z",
+        "date": "2027-01-23T14:00:00Z",
         "opponent": "Torino FC",
         "competition": "Serie A",
         "competitionSlug": "italy-serie-a"
@@ -4649,7 +4649,7 @@
         "competitionSlug": "italy-serie-a"
       },
       {
-        "date": "2027-01-17T00:00:00Z",
+        "date": "2027-01-17T14:00:00Z",
         "opponent": "AC Monza",
         "competition": "Serie A",
         "competitionSlug": "italy-serie-a"
@@ -4723,7 +4723,7 @@
         "competitionSlug": "italy-serie-a"
       },
       {
-        "date": "2027-01-17T00:00:00Z",
+        "date": "2027-01-17T17:00:00Z",
         "opponent": "Torino FC",
         "competition": "Serie A",
         "competitionSlug": "italy-serie-a"
@@ -4803,7 +4803,7 @@
         "competitionSlug": "italy-serie-a"
       },
       {
-        "date": "2027-01-24T00:00:00Z",
+        "date": "2027-01-23T19:45:00Z",
         "opponent": "Udinese Calcio",
         "competition": "Serie A",
         "competitionSlug": "italy-serie-a"
@@ -4883,7 +4883,7 @@
         "competitionSlug": "italy-serie-a"
       },
       {
-        "date": "2027-01-24T00:00:00Z",
+        "date": "2027-01-24T11:30:00Z",
         "opponent": "US Sassuolo",
         "competition": "Serie A",
         "competitionSlug": "italy-serie-a"
@@ -5025,7 +5025,7 @@
         "competitionSlug": "italy-serie-a"
       },
       {
-        "date": "2027-01-17T00:00:00Z",
+        "date": "2027-01-18T19:45:00Z",
         "opponent": "Frosinone Calcio",
         "competition": "Serie A",
         "competitionSlug": "italy-serie-a"
@@ -5093,7 +5093,7 @@
         "competitionSlug": "italy-serie-a"
       },
       {
-        "date": "2027-01-24T00:00:00Z",
+        "date": "2027-01-23T14:00:00Z",
         "opponent": "Parma Calcio",
         "competition": "Serie A",
         "competitionSlug": "italy-serie-a"
@@ -5161,7 +5161,7 @@
         "competitionSlug": "italy-serie-a"
       },
       {
-        "date": "2027-01-17T00:00:00Z",
+        "date": "2027-01-15T19:45:00Z",
         "opponent": "AS Roma",
         "competition": "Serie A",
         "competitionSlug": "italy-serie-a"
@@ -5229,7 +5229,7 @@
         "competitionSlug": "italy-serie-a"
       },
       {
-        "date": "2027-01-17T00:00:00Z",
+        "date": "2027-01-16T14:00:00Z",
         "opponent": "Como 1907",
         "competition": "Serie A",
         "competitionSlug": "italy-serie-a"
@@ -5303,7 +5303,7 @@
         "competitionSlug": "italy-serie-a"
       },
       {
-        "date": "2027-01-24T00:00:00Z",
+        "date": "2027-01-25T19:45:00Z",
         "opponent": "SS Lazio",
         "competition": "Serie A",
         "competitionSlug": "italy-serie-a"
@@ -5383,7 +5383,7 @@
         "competitionSlug": "ligue-des-champions"
       },
       {
-        "date": "2027-01-24T00:00:00Z",
+        "date": "2027-01-23T17:00:00Z",
         "opponent": "Venezia FC",
         "competition": "Serie A",
         "competitionSlug": "italy-serie-a"
@@ -5525,7 +5525,7 @@
         "competitionSlug": "ligue-des-champions"
       },
       {
-        "date": "2027-01-24T00:00:00Z",
+        "date": "2027-01-24T14:00:00Z",
         "opponent": "SSC Napoli",
         "competition": "Serie A",
         "competitionSlug": "italy-serie-a"
@@ -5599,7 +5599,7 @@
         "competitionSlug": "italy-serie-a"
       },
       {
-        "date": "2027-01-17T00:00:00Z",
+        "date": "2027-01-15T17:30:00Z",
         "opponent": "Inter Milan",
         "competition": "Serie A",
         "competitionSlug": "italy-serie-a"
@@ -5667,7 +5667,7 @@
         "competitionSlug": "italy-serie-a"
       },
       {
-        "date": "2027-01-24T00:00:00Z",
+        "date": "2027-01-22T19:45:00Z",
         "opponent": "Atalanta BC",
         "competition": "Serie A",
         "competitionSlug": "italy-serie-a"
@@ -5735,13 +5735,13 @@
         "competitionSlug": "italy-serie-a"
       },
       {
-        "date": "2027-01-17T00:00:00Z",
+        "date": "2027-01-17T19:45:00Z",
         "opponent": "Genoa",
         "competition": "Serie A",
         "competitionSlug": "italy-serie-a"
       },
       {
-        "date": "2027-01-24T00:00:00Z",
+        "date": "2027-01-24T19:45:00Z",
         "opponent": "Cagliari Calcio",
         "competition": "Serie A",
         "competitionSlug": "italy-serie-a"
@@ -5803,7 +5803,7 @@
         "competitionSlug": "italy-serie-a"
       },
       {
-        "date": "2027-01-17T00:00:00Z",
+        "date": "2027-01-16T17:00:00Z",
         "opponent": "Bologna FC",
         "competition": "Serie A",
         "competitionSlug": "italy-serie-a"
@@ -5871,7 +5871,7 @@
         "competitionSlug": "italy-serie-a"
       },
       {
-        "date": "2027-01-17T00:00:00Z",
+        "date": "2027-01-16T19:45:00Z",
         "opponent": "ACF Fiorentina",
         "competition": "Serie A",
         "competitionSlug": "italy-serie-a"
