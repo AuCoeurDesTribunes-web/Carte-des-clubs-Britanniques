@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T13:24:36.516Z",
+  "generated_at": "2026-12-23T22:30:44.974Z",
   "clubs": {
     "Aston Villa FC": [
       {
@@ -33,13 +33,13 @@
         "competitionSlug": "premier-league"
       },
       {
-        "date": "2027-02-10T20:00:00Z",
+        "date": "2027-02-09T19:30:00Z",
         "opponent": "AFC Bournemouth",
         "competition": "Premier League",
         "competitionSlug": "premier-league"
       },
       {
-        "date": "2027-02-27T15:00:00Z",
+        "date": "2027-02-28T14:00:00Z",
         "opponent": "Chelsea FC",
         "competition": "Premier League",
         "competitionSlug": "premier-league"
@@ -101,13 +101,13 @@
         "competitionSlug": "premier-league"
       },
       {
-        "date": "2027-02-06T15:00:00Z",
+        "date": "2027-02-07T14:00:00Z",
         "opponent": "Newcastle United FC",
         "competition": "Premier League",
         "competitionSlug": "premier-league"
       },
       {
-        "date": "2027-02-10T20:00:00Z",
+        "date": "2027-02-10T19:30:00Z",
         "opponent": "Leeds United FC",
         "competition": "Premier League",
         "competitionSlug": "premier-league"
@@ -175,19 +175,19 @@
         "competitionSlug": "premier-league"
       },
       {
-        "date": "2027-02-06T15:00:00Z",
+        "date": "2027-02-07T14:00:00Z",
         "opponent": "Manchester City",
         "competition": "Premier League",
         "competitionSlug": "premier-league"
       },
       {
-        "date": "2027-02-10T20:00:00Z",
+        "date": "2027-02-10T19:30:00Z",
         "opponent": "Nottingham Forest",
         "competition": "Premier League",
         "competitionSlug": "premier-league"
       },
       {
-        "date": "2027-02-27T15:00:00Z",
+        "date": "2027-02-26T20:00:00Z",
         "opponent": "Leeds United FC",
         "competition": "Premier League",
         "competitionSlug": "premier-league"
@@ -249,13 +249,13 @@
         "competitionSlug": "premier-league"
       },
       {
-        "date": "2027-02-10T20:00:00Z",
+        "date": "2027-02-10T20:15:00Z",
         "opponent": "Manchester City",
         "competition": "Premier League",
         "competitionSlug": "premier-league"
       },
       {
-        "date": "2027-02-27T15:00:00Z",
+        "date": "2027-02-27T17:30:00Z",
         "opponent": "Liverpool FC",
         "competition": "Premier League",
         "competitionSlug": "premier-league"
@@ -317,13 +317,13 @@
         "competitionSlug": "premier-league"
       },
       {
-        "date": "2027-02-06T15:00:00Z",
+        "date": "2027-02-06T12:30:00Z",
         "opponent": "Tottenham Hotspur",
         "competition": "Premier League",
         "competitionSlug": "premier-league"
       },
       {
-        "date": "2027-02-10T20:00:00Z",
+        "date": "2027-02-11T20:00:00Z",
         "opponent": "Arsenal FC",
         "competition": "Premier League",
         "competitionSlug": "premier-league"
@@ -391,13 +391,13 @@
         "competitionSlug": "premier-league"
       },
       {
-        "date": "2027-02-10T20:00:00Z",
+        "date": "2027-02-09T19:30:00Z",
         "opponent": "Sunderland AFC",
         "competition": "Premier League",
         "competitionSlug": "premier-league"
       },
       {
-        "date": "2027-02-27T15:00:00Z",
+        "date": "2027-02-27T12:30:00Z",
         "opponent": "Manchester City",
         "competition": "Premier League",
         "competitionSlug": "premier-league"
@@ -459,7 +459,7 @@
         "competitionSlug": "premier-league"
       },
       {
-        "date": "2027-02-10T20:00:00Z",
+        "date": "2027-02-10T19:30:00Z",
         "opponent": "Chelsea FC",
         "competition": "Premier League",
         "competitionSlug": "premier-league"
@@ -527,7 +527,7 @@
         "competitionSlug": "premier-league"
       },
       {
-        "date": "2027-02-10T20:00:00Z",
+        "date": "2027-02-10T19:30:00Z",
         "opponent": "Liverpool FC",
         "competition": "Premier League",
         "competitionSlug": "premier-league"
@@ -601,19 +601,19 @@
         "competitionSlug": "premier-league"
       },
       {
-        "date": "2027-02-06T15:00:00Z",
+        "date": "2027-02-06T17:30:00Z",
         "opponent": "Chelsea FC",
         "competition": "Premier League",
         "competitionSlug": "premier-league"
       },
       {
-        "date": "2027-02-10T20:00:00Z",
+        "date": "2027-02-09T20:15:00Z",
         "opponent": "Brighton and Hove Albion FC",
         "competition": "Premier League",
         "competitionSlug": "premier-league"
       },
       {
-        "date": "2027-02-27T15:00:00Z",
+        "date": "2027-02-28T16:30:00Z",
         "opponent": "Arsenal FC",
         "competition": "Premier League",
         "competitionSlug": "premier-league"
@@ -681,7 +681,7 @@
         "competitionSlug": "premier-league"
       },
       {
-        "date": "2027-02-10T20:00:00Z",
+        "date": "2027-02-09T19:30:00Z",
         "opponent": "Brentford FC",
         "competition": "Premier League",
         "competitionSlug": "premier-league"
@@ -743,7 +743,7 @@
         "competitionSlug": "premier-league"
       },
       {
-        "date": "2027-02-06T15:00:00Z",
+        "date": "2027-02-05T20:00:00Z",
         "opponent": "AFC Bournemouth",
         "competition": "Premier League",
         "competitionSlug": "premier-league"
@@ -817,7 +817,7 @@
         "competitionSlug": "premier-league"
       },
       {
-        "date": "2027-02-20T15:00:00Z",
+        "date": "2027-02-22T20:00:00Z",
         "opponent": "Tottenham Hotspur",
         "competition": "Premier League",
         "competitionSlug": "premier-league"
@@ -947,13 +947,13 @@
         "competitionSlug": "ligue-des-champions"
       },
       {
-        "date": "2027-02-06T15:00:00Z",
+        "date": "2027-02-07T16:30:00Z",
         "opponent": "Liverpool FC",
         "competition": "Premier League",
         "competitionSlug": "premier-league"
       },
       {
-        "date": "2027-02-20T15:00:00Z",
+        "date": "2027-02-20T12:30:00Z",
         "opponent": "Fulham FC",
         "competition": "Premier League",
         "competitionSlug": "premier-league"
@@ -1089,7 +1089,7 @@
         "competitionSlug": "premier-league"
       },
       {
-        "date": "2027-02-20T15:00:00Z",
+        "date": "2027-02-21T14:00:00Z",
         "opponent": "Hull City",
         "competition": "Premier League",
         "competitionSlug": "premier-league"
@@ -1157,7 +1157,7 @@
         "competitionSlug": "premier-league"
       },
       {
-        "date": "2027-02-20T15:00:00Z",
+        "date": "2027-02-21T16:30:00Z",
         "opponent": "Manchester United",
         "competition": "Premier League",
         "competitionSlug": "premier-league"
@@ -1349,7 +1349,7 @@
         "competitionSlug": "premier-league"
       },
       {
-        "date": "2027-02-20T15:00:00Z",
+        "date": "2027-02-20T17:30:00Z",
         "opponent": "Newcastle United FC",
         "competition": "Premier League",
         "competitionSlug": "premier-league"
