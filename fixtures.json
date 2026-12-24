@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T22:30:44.974Z",
+  "generated_at": "2026-12-24T13:31:25.232Z",
   "clubs": {
     "Aston Villa FC": [
       {
@@ -4463,7 +4463,7 @@
         "competitionSlug": "italy-serie-a"
       },
       {
-        "date": "2027-01-24T11:30:00Z",
+        "date": "2027-01-23T14:00:00Z",
         "opponent": "US Sassuolo",
         "competition": "Serie A",
         "competitionSlug": "italy-serie-a"
@@ -5037,7 +5037,7 @@
         "competitionSlug": "italy-serie-a"
       },
       {
-        "date": "2027-01-23T14:00:00Z",
+        "date": "2027-01-24T11:30:00Z",
         "opponent": "Parma Calcio",
         "competition": "Serie A",
         "competitionSlug": "italy-serie-a"
